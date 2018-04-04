@@ -13,6 +13,6 @@ Once collected, the  data is displayed on an interactive map and available for�
 Citizens can visit SpeedUpLouisville.com from any device to take the free Internet service test. The data provided by the test and short survey will be stored in a publicly available database, combined with other results, and published to the map and to SpeedUpLouisville.com in a form that does not identify contributors.
 This test does not collect information about personal Internet traffic such as emails, web searches, or other personally identifiable information. 
 
-##About the Developers
+## About the Developers
 
 The SpeedUpLouisville.com  project started at a local civic hackathon led by the Civic Data Alliance and hosted by Code Louisville. Eric Littleton, Jon Matar and the PowerUp Labs software development team later volunteered to continue the work started during the hackathon. LVL1, a local makerspace, also provided funding for the paid web tools required to complete the project.
